@@ -2,11 +2,11 @@
 
 CS senior at Cal State East Bay (B.S., graduating Dec 2026, GPA 3.8). I build and evaluate LLM agents: tool-using coding agents, agent evals, and memory systems. Fremont, CA. Open to new-grad roles anywhere in the U.S. from January 2027.
 
-## What I work on
+## Experience
 
-- **LLM memory research.** Undergraduate researcher with Prof. Hongmin Li. I built a multithreaded Python pipeline that benchmarks RAG, Mem0, and prompt-cached full-context systems on LoCoMo, LongMemEval-S, and MemoryAgentBench, and I model the cost break-even point where retrieval or a memory layer becomes cheaper than prompt caching: https://github.com/Rahul4301/Memstudy
-- **Agent evaluation and cost.** At Lawrence Livermore National Laboratory (summer 2026) I cut API costs about 40% with complexity-aware model routing, shipped an LLM cost dashboard, and validated agent quality at 93% requirement satisfaction on 160 cases with an Agent-as-a-Judge framework. The internship work itself is private.
-- **Agent tooling.** Coding-agent harnesses with LSP navigation, atomic multi-file patching, Git worktrees, and human-in-the-loop safeguards. TypeScript, Python, Swift.
+- **Undergraduate Researcher, LLM Memory Systems** (Cal State East Bay, advisor Prof. Hongmin Li, Oct 2026 to present). Built a multithreaded Python pipeline that benchmarks RAG, Mem0, and prompt-cached full-context systems on LoCoMo, LongMemEval-S, and MemoryAgentBench, with thread-safe per-request cost metering and retry on API errors. Modeling the cost break-even point where retrieval or a memory layer becomes cheaper than prompt caching: https://github.com/Rahul4301/Memstudy
+- **Software Engineering Intern, BernieAI** (Lawrence Livermore National Laboratory, May to Aug 2026). Cut API costs about 40% with complexity-aware model routing and context engineering. Shipped an LLM cost dashboard to production for about 20 developers and managers (8 FastAPI endpoints; per-prompt tokens, energy, and peak usage logged with async DynamoDB and LiteLLM pricing metadata). Validated agent quality at 93% requirement satisfaction and 71% task solve rate on 160 cases with an Agent-as-a-Judge framework. Cut federal property query time 58% by benchmarking a Neo4j graph backend against Oracle SQL.
+- **Software Engineer, The San Francisco Tooling Company** (remote, Apr to May 2026). Built an agentic coding harness with LSP code navigation, atomic multi-file patching, and Git worktrees. Cut mean MCP tool-call latency 62% by moving tool execution to AWS Lambda. Added human-in-the-loop safeguards for agent mutations: approval gates, undo, and enforced justification of risky requests.
 
 ## Projects
 
@@ -21,6 +21,4 @@ CS senior at Cal State East Bay (B.S., graduating Dec 2026, GPA 3.8). I build an
 
 ## Tools
 
-Claude Code, Codex, Cursor
-
-The Jun to Aug 2026 gap in my timeline is the LLNL internship.
+TypeScript, Python, Swift. Claude Code, Codex, Cursor.
